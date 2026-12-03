@@ -5,6 +5,8 @@ ___
 ## useful websites  
 >[developer roadmaps -- roadmap.sh](https://roadmap.sh/roadmaps) // study guides for developers
 
+>[BotsTest](https://botstest.com/) // robotics learning roadmaps and reference material for robot programming
+
 >[quickref.me](https://quickref.me/) // recommended  
 [devhints.io](https://devhints.io/)  
 [shecodes -- frontendcheatsheets.com](https://www.frontendcheatsheets.com/)  
